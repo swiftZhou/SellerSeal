@@ -1,0 +1,6 @@
+# Retouch model is committed or fetched via:
+#   bash Scripts/download_migan_model.sh
+
+.DS_Store
+xcuserdata/
+*.xcuserstate
